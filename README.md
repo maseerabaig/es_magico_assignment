@@ -23,9 +23,6 @@ It allows users to create projects and manage tasks with some simple workflow fe
 - Project creation and listing
 - Task creation, update, and delete
 - Task status update
-- Basic dependency selection (stored only)
-- Simple execution logic (priority-based sorting)
-- Basic simulation logic (based on available time)
 - Version number increment on update
 
 ---
@@ -54,9 +51,6 @@ Tasks are selected based on available hours and priority.
 
 ## Assumptions
 
-- Dependencies are stored but not validated
-- Execution logic is simplified
-- Real-time updates are not included
 - The system is built as a basic version for demonstration
 
 ---
@@ -64,14 +58,14 @@ Tasks are selected based on available hours and priority.
 ## Setup
 
 ### Backend
-cd backend
-npm install
+cd backend/
+npm install/
 npm run dev
 
 
 ### Frontend
-cd frontend
-npm install
+cd frontend/
+npm install/
 npm run dev
 
 
